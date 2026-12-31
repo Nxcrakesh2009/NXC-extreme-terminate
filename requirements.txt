@@ -1,0 +1,15 @@
+# ⚠️ IMPORTANT: py-tgcalls MUST be 3.x — isme hi call.record / mute / unmute / send_frame
+# aur change_volume_call (200% volume hack) available hai. 2.0.6 pe bot crash hoga!
+py-tgcalls==3.0.1
+
+# Assistant client (pyrogram fork — "pyrogram" naam se hi import hota hai)
+kurigram[fast]>=2.2.22
+
+numpy>=2.0
+pymongo>=4.8
+python-dotenv>=1.0
+pillow>=10.0
+
+# Optional helpers
+yt-dlp
+ffmpeg-python
